@@ -158,7 +158,7 @@ export class JobsService {
       this.jobsRepository.create(data),
     );
 
-    if (jobStatus === 'ADMIN_REVIEW') {
+    if (jobStatus === 'ADMIN_REVIEW' && !isAdmin) {
       this.notifyAdminsJobPending(savedJob.id).catch((e) =>
         console.error('Failed to send job pending admin email:', e),
       );

@@ -20,6 +20,17 @@ export class UpdateEmailTemplateDto {
 }
 
 export class PreviewEmailTemplateDto {
+  @ApiPropertyOptional({ description: 'Unsaved subject override for live preview' })
+  @IsOptional()
+  @IsString()
+  @MaxLength(500)
+  subject?: string;
+
+  @ApiPropertyOptional({ description: 'Unsaved HTML body override for live preview' })
+  @IsOptional()
+  @IsString()
+  htmlBody?: string;
+
   @ApiPropertyOptional({ description: 'Sample variables for preview' })
   @IsOptional()
   variables?: Record<string, string>;

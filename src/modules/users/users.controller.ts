@@ -45,6 +45,21 @@ export class UsersController {
     return this.usersService.create(createUserDto);
   }
 
+  @Post('admin')
+  @UseGuards(JwtAuthGuard, RolesGuard)
+  @Roles(RoleStatus.ADMIN)
+  @ApiBearerAuth()
+  @ApiResponse({
+    status: 201,
+    description: 'Admin creates user/employer without sending registration email',
+    type: User,
+  })
+  async createByAdmin(@Body() createUserDto: CreateUserDto): Promise<User> {
+    return this.usersService.create(createUserDto, {
+      suppressRegistrationEmails: true,
+    });
+  }
+
   @Get('profile')
   @UseGuards(JwtAuthGuard)
   @ApiBearerAuth()

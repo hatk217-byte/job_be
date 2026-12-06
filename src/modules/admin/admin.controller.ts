@@ -267,11 +267,16 @@ export class AdminController {
     @Body() dto: PreviewEmailTemplateDto,
   ) {
     const template = await this.emailTemplateService.findByCode(code);
+    const previewTarget = {
+      ...template,
+      subject: dto.subject !== undefined ? dto.subject : template.subject,
+      htmlBody: dto.htmlBody !== undefined ? dto.htmlBody : template.htmlBody,
+    };
     const sampleVars = this.emailTemplateService.getSampleVariables(code);
     const variables = { ...sampleVars, ...(dto.variables || {}) };
     const rendered = this.emailTemplateService.render(
       code,
-      template,
+      previewTarget,
       variables,
     );
     return rendered;

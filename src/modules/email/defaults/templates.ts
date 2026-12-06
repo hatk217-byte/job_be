@@ -46,6 +46,7 @@ export const DEFAULT_EMAIL_TEMPLATES: DefaultEmailTemplate[] = [
 <p>Thời gian gửi: {{sentAt}}</p>`,
     ),
     variables: ['siteName', 'sentAt', 'year'],
+    isActive: false,
   },
   {
     code: 'ACCOUNT_CREDENTIALS_CANDIDATE',
@@ -77,6 +78,7 @@ export const DEFAULT_EMAIL_TEMPLATES: DefaultEmailTemplate[] = [
       'siteName',
       'year',
     ],
+    isActive: true,
   },
   {
     code: 'ACCOUNT_CREDENTIALS_EMPLOYER',
@@ -110,6 +112,7 @@ export const DEFAULT_EMAIL_TEMPLATES: DefaultEmailTemplate[] = [
       'siteName',
       'year',
     ],
+    isActive: true,
   },
   {
     code: 'APPLICATION_CONFIRMATION',
@@ -132,6 +135,7 @@ export const DEFAULT_EMAIL_TEMPLATES: DefaultEmailTemplate[] = [
       'siteName',
       'year',
     ],
+    isActive: true,
   },
   {
     code: 'NEW_APPLICATION_EMPLOYER',
@@ -156,6 +160,7 @@ export const DEFAULT_EMAIL_TEMPLATES: DefaultEmailTemplate[] = [
       'siteName',
       'year',
     ],
+    isActive: false,
   },
   {
     code: 'COMPANY_PENDING_ADMIN',
@@ -174,6 +179,7 @@ export const DEFAULT_EMAIL_TEMPLATES: DefaultEmailTemplate[] = [
       'siteName',
       'year',
     ],
+    isActive: false,
   },
   {
     code: 'COMPANY_PENDING_EMPLOYER',
@@ -196,6 +202,7 @@ export const DEFAULT_EMAIL_TEMPLATES: DefaultEmailTemplate[] = [
       'siteName',
       'year',
     ],
+    isActive: false,
   },
   {
     code: 'COMPANY_APPROVED',
@@ -210,6 +217,7 @@ export const DEFAULT_EMAIL_TEMPLATES: DefaultEmailTemplate[] = [
 <p>Bạn có thể đăng tin tuyển dụng tại: <a href="{{dashboardUrl}}">{{dashboardUrl}}</a></p>`,
     ),
     variables: ['fullName', 'companyName', 'dashboardUrl', 'siteName', 'year'],
+    isActive: false,
   },
   {
     code: 'COMPANY_REJECTED',
@@ -231,6 +239,7 @@ export const DEFAULT_EMAIL_TEMPLATES: DefaultEmailTemplate[] = [
       'siteName',
       'year',
     ],
+    isActive: false,
   },
   {
     code: 'JOB_PENDING_ADMIN',
@@ -249,6 +258,7 @@ export const DEFAULT_EMAIL_TEMPLATES: DefaultEmailTemplate[] = [
       'siteName',
       'year',
     ],
+    isActive: false,
   },
   {
     code: 'JOB_PENDING_EMPLOYER',
@@ -271,6 +281,7 @@ export const DEFAULT_EMAIL_TEMPLATES: DefaultEmailTemplate[] = [
       'siteName',
       'year',
     ],
+    isActive: true,
   },
   {
     code: 'JOB_APPROVED',
@@ -284,6 +295,7 @@ export const DEFAULT_EMAIL_TEMPLATES: DefaultEmailTemplate[] = [
 <p><a class="btn" href="{{jobUrl}}">Xem tin tuyển dụng</a></p>`,
     ),
     variables: ['fullName', 'jobTitle', 'jobUrl', 'siteName', 'year'],
+    isActive: false,
   },
   {
     code: 'JOB_REJECTED',
@@ -305,6 +317,7 @@ export const DEFAULT_EMAIL_TEMPLATES: DefaultEmailTemplate[] = [
       'siteName',
       'year',
     ],
+    isActive: false,
   },
   {
     code: 'PASSWORD_CHANGED',
@@ -319,6 +332,7 @@ export const DEFAULT_EMAIL_TEMPLATES: DefaultEmailTemplate[] = [
 <p>Thời gian: {{changedAt}}</p>`,
     ),
     variables: ['fullName', 'email', 'changedAt', 'siteName', 'year'],
+    isActive: false,
   },
   {
     code: 'PASSWORD_RESET',
@@ -341,6 +355,7 @@ export const DEFAULT_EMAIL_TEMPLATES: DefaultEmailTemplate[] = [
       'siteName',
       'year',
     ],
+    isActive: false,
   },
   {
     code: 'JOB_EXPIRING_SOON',
@@ -362,6 +377,7 @@ export const DEFAULT_EMAIL_TEMPLATES: DefaultEmailTemplate[] = [
       'siteName',
       'year',
     ],
+    isActive: false,
   },
   {
     code: 'JOB_EXPIRED',
@@ -382,6 +398,7 @@ export const DEFAULT_EMAIL_TEMPLATES: DefaultEmailTemplate[] = [
       'siteName',
       'year',
     ],
+    isActive: false,
   },
   {
     code: 'EMAIL_VERIFICATION',
@@ -419,7 +436,7 @@ export const DEFAULT_EMAIL_TEMPLATES: DefaultEmailTemplate[] = [
       'siteName',
       'year',
     ],
-    isActive: true,
+    isActive: false,
   },
   {
     code: 'CONTACT_FORM_USER',
@@ -438,7 +455,7 @@ export const DEFAULT_EMAIL_TEMPLATES: DefaultEmailTemplate[] = [
 <p>Trân trọng,<br><strong>Đội ngũ {{siteName}}</strong></p>`,
     ),
     variables: ['fullName', 'email', 'subjectLabel', 'message', 'siteName', 'year'],
-    isActive: true,
+    isActive: false,
   },
   {
     code: 'CONTACT_FORM_ADMIN',
@@ -458,7 +475,7 @@ export const DEFAULT_EMAIL_TEMPLATES: DefaultEmailTemplate[] = [
 <p>Vui lòng phản hồi người gửi qua email trực tiếp.</p>`,
     ),
     variables: ['fullName', 'email', 'subjectLabel', 'message', 'siteName', 'year'],
-    isActive: true,
+    isActive: false,
   },
 ];
 
